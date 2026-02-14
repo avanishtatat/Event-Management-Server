@@ -4,6 +4,8 @@ const connectDb = require('./config/db')
 const cors = require('cors')
 
 const authRoutes = require('./routes/authRoutes')
+const eventRoutes = require('./routes/eventRoutes')
+const registrationRoutes = require('./routes/registrationRoutes')
 
 const app = express()
 
@@ -17,6 +19,8 @@ app.get('/', (req, res) => {
 })
 
 app.use('/api/auth', authRoutes)
+app.use('/api/events', eventRoutes)
+app.use('/api/registration', registrationRoutes)
 
 const port = process.env.PORT || 8000
 

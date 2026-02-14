@@ -1,0 +1,164 @@
+[
+  {
+    "name": "Tech Innovators Summit 2026",
+    "organizer": "FutureStack Labs",
+    "location": "Bengaluru Convention Center",
+    "date": "2026-03-12T09:00:00.000Z",
+    "description": "A one-day summit on AI, cloud-native systems, and product innovation.",
+    "capacity": 500,
+    "category": "Technology"
+  },
+  {
+    "name": "Spring Startup Pitch Night",
+    "organizer": "Venture Bridge",
+    "location": "Mumbai Tech Hub",
+    "date": "2026-03-20T15:30:00.000Z",
+    "description": "Early-stage startups pitch to investors and mentors.",
+    "capacity": 220,
+    "category": "Business"
+  },
+  {
+    "name": "City Marathon Expo",
+    "organizer": "RunWell Foundation",
+    "location": "Delhi Sports Arena",
+    "date": "2026-04-05T07:00:00.000Z",
+    "description": "Pre-marathon expo featuring gear, workshops, and athlete talks.",
+    "capacity": 800,
+    "category": "Sports"
+  },
+  {
+    "name": "Design Thinking Workshop",
+    "organizer": "Creativa Studio",
+    "location": "Pune Innovation Loft",
+    "date": "2026-04-09T10:00:00.000Z",
+    "description": "Hands-on workshop on design thinking and rapid prototyping.",
+    "capacity": 120,
+    "category": "Workshop"
+  },
+  {
+    "name": "Global Food Carnival",
+    "organizer": "Taste Trails",
+    "location": "Hyderabad Exhibition Grounds",
+    "date": "2026-04-18T11:00:00.000Z",
+    "description": "A culinary event showcasing international cuisines and live kitchens.",
+    "capacity": 1500,
+    "category": "Food"
+  },
+  {
+    "name": "Indie Music Night",
+    "organizer": "EchoStage",
+    "location": "Goa Beach Amphitheatre",
+    "date": "2026-04-25T18:00:00.000Z",
+    "description": "Live performances by emerging indie bands and solo artists.",
+    "capacity": 600,
+    "category": "Music"
+  },
+  {
+    "name": "Women in Leadership Forum",
+    "organizer": "LeadForward Network",
+    "location": "Chennai Business Center",
+    "date": "2026-05-02T09:30:00.000Z",
+    "description": "Panel discussions and networking with leaders across industries.",
+    "capacity": 300,
+    "category": "Conference"
+  },
+  {
+    "name": "Photography Masterclass",
+    "organizer": "LensCraft Academy",
+    "location": "Jaipur Art House",
+    "date": "2026-05-08T08:30:00.000Z",
+    "description": "Masterclass covering portrait, street, and post-processing techniques.",
+    "capacity": 90,
+    "category": "Education"
+  },
+  {
+    "name": "Blockchain Builders Meetup",
+    "organizer": "ChainCircle",
+    "location": "Noida Co-Work Arena",
+    "date": "2026-05-14T14:00:00.000Z",
+    "description": "Technical talks and demos on Web3 infrastructure and security.",
+    "capacity": 180,
+    "category": "Technology"
+  },
+  {
+    "name": "Summer Book Fair",
+    "organizer": "Readers Guild",
+    "location": "Kolkata Town Hall",
+    "date": "2026-05-22T10:00:00.000Z",
+    "description": "Book stalls, author signings, and literary sessions.",
+    "capacity": 700,
+    "category": "Literature"
+  },
+  {
+    "name": "Career Launch Bootcamp",
+    "organizer": "SkillBridge Institute",
+    "location": "Ahmedabad Learning Center",
+    "date": "2026-06-03T09:00:00.000Z",
+    "description": "Resume clinics, mock interviews, and career strategy sessions.",
+    "capacity": 250,
+    "category": "Career"
+  },
+  {
+    "name": "Green Energy Expo",
+    "organizer": "EcoGrid Alliance",
+    "location": "Surat Expo Center",
+    "date": "2026-06-11T10:30:00.000Z",
+    "description": "Exhibition of renewable energy solutions and sustainability talks.",
+    "capacity": 950,
+    "category": "Environment"
+  },
+  {
+    "name": "AI for Developers Conference",
+    "organizer": "CodeOrbit",
+    "location": "Bhopal Tech Park",
+    "date": "2026-06-19T09:00:00.000Z",
+    "description": "Conference on practical AI implementation for software teams.",
+    "capacity": 420,
+    "category": "Technology"
+  },
+  {
+    "name": "Yoga & Wellness Retreat",
+    "organizer": "ZenPulse",
+    "location": "Rishikesh Riverside Camp",
+    "date": "2026-06-27T06:00:00.000Z",
+    "description": "Guided yoga sessions, mindfulness workshops, and wellness coaching.",
+    "capacity": 160,
+    "category": "Health"
+  },
+  {
+    "name": "FinTech Leaders Roundtable",
+    "organizer": "CapitalNext",
+    "location": "Gurugram Finance Plaza",
+    "date": "2026-07-04T13:00:00.000Z",
+    "description": "Closed-door roundtable discussing digital finance trends and policy.",
+    "capacity": 110,
+    "category": "Finance"
+  },
+  {
+    "name": "Cinema Under the Stars",
+    "organizer": "Moonlight Screenings",
+    "location": "Lucknow Open Grounds",
+    "date": "2026-07-12T19:00:00.000Z",
+    "description": "Outdoor movie experience featuring classics and indie films.",
+    "capacity": 450,
+    "category": "Entertainment"
+  },
+  {
+    "name": "Community Hackathon 48H",
+    "organizer": "HackTogether",
+    "location": "Kochi Innovation Hub",
+    "date": "2026-07-24T08:00:00.000Z",
+    "description": "Collaborative coding event solving civic and social challenges.",
+    "capacity": 300,
+    "category": "Hackathon"
+  },
+  {
+    "name": "Digital Marketing Deep Dive",
+    "organizer": "GrowthSprint",
+    "location": "Indore Media Center",
+    "date": "2026-08-01T10:00:00.000Z",
+    "description": "Advanced sessions on SEO, performance campaigns, and analytics.",
+    "capacity": 200,
+    "category": "Marketing"
+  }
+]
