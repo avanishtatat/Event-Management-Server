@@ -11,7 +11,7 @@ const signup = async (req, res) => {
 
     // Check if user already exists 
     if (user) {
-      return res.status(400).json({ success: false, message: "User already exists" })
+      return res.status(400).json({ success: false, message: "User already exists" }) 
     }
 
     // Hash password 
@@ -49,7 +49,10 @@ const login = async (req, res) => {
 
     // Generate token 
     const token = jwt.sign({ userId: user._id }, process.env.JWT_SECRET, { expiresIn: '24h' })
-    return res.status(200).json({ success: true, message: 'Login Successful', token})
+
+    // Removed password 
+    const userData = await User.findById(user._id).select('-password')
+    return res.status(200).json({ success: true, message: 'Login Successful', token, user: userData})
 
   } catch (error) {
     console.error("Login Error: ", error)

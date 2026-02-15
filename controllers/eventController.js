@@ -1,4 +1,5 @@
-const Event = require('../models/event-model')
+const Event = require('../models/event-model');
+const Registration = require('../models/registration-model');
 
 const getEvents = async (req, res) => {
   const { search, category, location, page = 1, limit = 5 } = req.query;
@@ -38,8 +39,10 @@ const getEvents = async (req, res) => {
 const getEvent = async (req, res) => {
   const {id} = req.params 
   try{
+    const registeredUserCount = await Registration.countDocuments({ eventId: id });
     const event = await Event.findById(id)
-    return res.status(200).json({success: true, message: 'Event found', data: event})
+    const availableSeats = event.capacity - registeredUserCount
+    return res.status(200).json({success: true, message: 'Event found', data: event, availableSeats })
   }catch(error){
     console.error("Get Event Error: ", error) 
     return res.status(500).json({success: false, message: 'Server error'})
